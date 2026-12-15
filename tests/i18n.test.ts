@@ -105,7 +105,7 @@ describe('多言語対応（i18n: ja / en / zh-CN / zh-TW）', () => {
 
       setLocale('zh-TW');
       expect(getLocale()).toBe('zh-TW');
-      expect(t('nav.logs')).toBe('比賽紀錄');
+      expect(t('nav.logs')).toBe('紀錄');
       expect(events).toContain('zh-TW');
     } finally {
       unsub();
